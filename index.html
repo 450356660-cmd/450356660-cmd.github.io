@@ -299,6 +299,8 @@ h1 .line--2>span{font-family:var(--serif);font-style:italic;font-weight:400;colo
 /* ---------- FOOTER ---------- */
 footer{border-top:1px solid var(--line);padding:26px var(--pad);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--paper-faint)}
 footer a:hover{color:var(--paper)}
+footer .icp{color:var(--paper-faint);text-decoration:none;letter-spacing:.08em;transition:color .3s}
+footer .icp:hover{color:var(--gold)}
 .to-top{display:inline-flex;align-items:center;gap:8px;cursor:pointer;background:none;border:0;color:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit}
 .to-top svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:1.5}
 
@@ -628,6 +630,7 @@ footer a:hover{color:var(--paper)}
 
 <footer>
   <span>© <span id="year">2026</span> <span data-i18n="footer.company">深圳市空白视觉科技有限公司</span> · <span data-i18n="footer.copy">保留所有权利</span></span>
+  <a class="icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" data-i18n="footer.icp">粤ICP备2026196122号</a>
   <button class="to-top" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">
     <svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
     <span>TOP</span>
@@ -695,7 +698,7 @@ const I18N = {
     'contact.desc':'把你的品牌、目标和时间节点发给我们，两个工作日内回复初步创意方向与报价区间。',
     'contact.cta1':'发送合作需求','contact.cta2':'电话沟通',
     'contact.addrLabel':'工作室','contact.addr':'深圳市 · 空白视觉',
-    'footer.company':'深圳市空白视觉科技有限公司','footer.copy':'保留所有权利'
+    'footer.company':'深圳市空白视觉科技有限公司','footer.copy':'保留所有权利','footer.icp':'粤ICP备2026196122号'
   },
   en: {
     'nav.work':'Work','nav.services':'Services','nav.about':'Studio','nav.contact':'Contact','nav.cta':'Start a project',
@@ -732,7 +735,7 @@ const I18N = {
     'contact.desc':'Send us your brand, your goal and your timeline. You will get an initial creative direction and a budget range within two working days.',
     'contact.cta1':'Send a brief','contact.cta2':'Call us',
     'contact.addrLabel':'Studio','contact.addr':'Shenzhen · Blank Vision',
-    'footer.company':'Shenzhen Blank Vision Technology Co., Ltd.','footer.copy':'All rights reserved'
+    'footer.company':'Shenzhen Blank Vision Technology Co., Ltd.','footer.copy':'All rights reserved','footer.icp':'粤ICP备2026196122号'
   }
 };
 
